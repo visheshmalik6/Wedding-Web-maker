@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Preview - Wedding Web Designer</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="preview.css" />
+
+    <!-- Prism.js for code highlighting -->
+     <script src="preview.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-html.min.js"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <img class="logo" src="your-logo.png" alt="Logo">
+        <h1 class="title">Wedding Web Designer</h1>
+    </header>
+
+    <!-- PAGE PREVIEW -->
+    <section class="preview-box">
+        <h2 class="section-title">Your Page Preview</h2>
+        <iframe id="previewFrame"></iframe>
+    </section>
+
+
+    <!-- ✅ GENERATED CODE SECTION -->
+    <section class="code-preview-box">
+        <div class="code-header-flex">
+            <h2 class="section-title">Generated Website Code</h2>
+            <button id="copyCode" class="btn copy-btn">Copy Code</button>
+        </div>
+
+        <pre class="code-block">
+<code id="generatedCode" class="language-html"></code>
+        </pre>
+    </section>
+
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-buttons">
+        <a href="yourGeneratedPage.html" download>
+            <button class="btn download">Download Code</button>
+        </a>
+
+        <a href="/editor.html">
+            <button class="btn back">Edit Again</button>
+        </a>
+    </div>
+
+
+    <!-- INSERT GENERATED CODE -->
+    <script>
+        // TEMPORARY SAMPLE CODE — Replace with real user-generated content
+        const userHTML = `<h1 class='font-vibe'>Aarav & Meera</h1>`;
+        const userCSS = `body { background: #fff8e7; } h1 { color: #d4af37; }`;
+        const userJS = `console.log('Wedding site loaded!');`;
+
+        // ✅ FIX: Escape <script> so JS doesn't break
+        const finalCode = `
+<!-- HTML -->
+${userHTML}
+
+<!-- CSS -->
+<style>
+${userCSS}
+</style>
+
+<!-- JS -->
+&lt;script&gt;
+${userJS}
+&lt;/script&gt;
+`;
+
+        document.getElementById("generatedCode").textContent = finalCode;
+        Prism.highlightAll();
+
+        // Copy code feature
+        document.getElementById("copyCode").addEventListener("click", () => {
+            navigator.clipboard.writeText(finalCode);
+            alert("Code copied to clipboard!");
+        });
+    </script>
+
+</body>
+</html>

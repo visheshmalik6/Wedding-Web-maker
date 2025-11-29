@@ -1,0 +1,13 @@
+
+<!-- HTML -->
+<h1 class='font-vibe'>Aarav & Meera</h1>
+
+<!-- CSS -->
+<style>
+body { background: #fff8e7; } h1 { color: #d4af37; }
+</style>
+
+<!-- JS -->
+&lt;script&gt;
+console.log('Wedding site loaded!');
+&lt;/script&gt;

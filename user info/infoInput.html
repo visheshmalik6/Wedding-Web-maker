@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wedding Info</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="infoInput.css">
+</head>
+
+<body class="font-inter min-h-screen flex items-center justify-center p-6">
+
+    <div class="bg-white p-8 rounded-xl shadow-xl w-full max-w-xl border-t-8" 
+         style="border-color: var(--color-primary-gold);">
+
+        <h1 class="text-5xl font-vibe text-center mb-6" style="color: var(--color-primary-gold);">
+            Wedding Details
+        </h1>
+
+        <form id="infoForm" class="space-y-5">
+            <input type="text" id="partner1" placeholder="Partner One Name" class="w-full p-3 border rounded-lg" required>
+            <input type="text" id="partner2" placeholder="Partner Two Name" class="w-full p-3 border rounded-lg" required>
+
+            <input type="date" id="date" class="w-full p-3 border rounded-lg" required>
+
+            <input type="text" id="venue" placeholder="Venue Name" class="w-full p-3 border rounded-lg" required>
+
+            <textarea id="address" placeholder="Full Venue Address" class="w-full p-3 border rounded-lg" rows="2" required></textarea>
+
+            <input type="date" id="rsvpDate" class="w-full p-3 border rounded-lg" required>
+
+            <input type="email" id="email" placeholder="Contact Email" class="w-full p-3 border rounded-lg" required>
+
+            <button 
+                class="toPreview"
+                onclick="window.location.href='/preview page/preview.html'">
+                Continue to Preview
+            </button>
+
+        </form>
+    </div>
+
+    <script src="infoInput.js" ></script>
+
+</body>
+</html>

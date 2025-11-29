@@ -1,0 +1,59 @@
+.font-vibe { font-family: 'Great Vibes', cursive; }
+.font-inter { font-family: 'Inter', sans-serif; }
+
+:root {
+    --color-ivory-bg: #f7f3ed;
+    --color-soft-gold: #d1c8b3;
+    --color-primary-gold: #d4af37;
+    --color-text-dark: #374151;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--color-soft-gold); 
+    border-radius: 10px;
+}
+
+body {
+    background-color: var(--color-ivory-bg);
+    color: var(--color-text-dark);
+}
+
+input, textarea {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    box-shadow: 0 0 0 2px var(--color-primary-gold), 0 0 0 4px rgba(212, 175, 55, 0.4);
+    border-color: var(--color-primary-gold);
+}
+.toPreview {
+    background: var(--color-primary-gold);
+    color: white;
+    padding: 12px 28px;
+    font-size: 18px;
+    font-weight: 500;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+
+    
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    
+    
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+
+.toPreview:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+
+.toPreview:active {
+    transform: scale(0.97);
+}

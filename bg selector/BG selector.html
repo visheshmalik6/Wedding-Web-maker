@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Background Selector</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="BG selector.css">
+</head>
+<body>
+
+    <h1>Select a Background</h1>
+
+    <div class="BG">
+        <div class="BG1"><img src="Mahboob-sent-you-a-Pin.jpg"></div>
+        <div class="BG2"><img src="pngtree-golden-green-mandala-art-background-with-border-invitation-card-wedding-islamic-picture-image_1597514.jpg"></div>
+        <div class="BG3"><img src="rectangle-rose-frame-marble-background_53876-113832.jpg"></div>
+        <div class="BG4"><img src="wedding-invitation-card-background-template-design-f37fa4833424fd9079e726649ac2cd7d_screen.jpg"></div>
+    </div>
+
+    <h2>OR Upload Your Own Background</h2>
+
+    <div class="userBG">
+        <form action="/upload-image" method="post" enctype="multipart/form-data">
+            <label for="imageUpload">Upload an Image:</label><br>
+            <input type="file" id="imageUpload" name="imageFile" accept="image/*"><br><br>
+            <input type="submit" value="Submit Image">
+        </form>
+    </div>
+    
+
+    <div>
+        <a href="/user info/infoInput.html">
+            <button class="nextpage">
+                Next Page →
+            </button>
+        </a>
+    </div>
+
+
+<script src="BG selector.js"></script>
+</body>
+</html>

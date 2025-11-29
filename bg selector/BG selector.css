@@ -1,0 +1,99 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #faf6f2;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem;
+    margin-top: 30px;
+    color: #c08a65;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin: 40px 0 25px;
+    color: #c08a65;
+    font-family: 'Great Vibes', cursive;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+
+.BG {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.BG div {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.BG div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.BG img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.userBG {
+    background: #ffffff;
+    width: 90%;
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+label {
+    font-size: 1rem;
+    color: #444;
+}
+
+input[type="file"] {
+    margin-top: 10px;
+}
+
+input[type="submit"] {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #c08a65;
+    color: white;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background: #a46b4c;
+}
+.nextpage{
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #c08a65;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+}

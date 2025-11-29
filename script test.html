@@ -1,0 +1,77 @@
+<html>
+    <head>
+        <title>Test</title>
+    </head>
+    <body>
+        <div>
+            <!-- Data attributes store the 'action' name and the value/key -->
+            <button class="action-btn" data-action="addGreeting" data-key="greeting" data-value="Hello, world!">hello</button>
+            <button class="action-btn" data-action="addSalutation" data-key="saludo" data-value="HOLA">HOLA</button>
+            <button class="action-btn" data-action="addSalutation" data-key="pranam" data-value="Namaste">Namaste</button>
+        </div>
+        <div>
+            <form id="myForm">
+                <label for="fname">First name:</label><br>
+                <input type="text" id="fname" name="fname"><br>
+                <label for="lname">Last name:</label><br>
+                <input type="text" id="lname" name="lname">
+                <button type="submit">Submit Form</button>
+            </form>
+        </div>
+    </body>
+    <script>
+        // The object where all values will be stored
+        let userCode = {
+            name: "Main Object",
+            data: "Some data"
+        };
+        
+        // Define an object to map action names to JavaScript functions
+        const actions = {
+            addGreeting: (key, value) => {
+                userCode[key] = value + " (via greeting button)";
+                console.log(`Executed addGreeting for ${key}`);
+            },
+            addSalutation: (key, value) => {
+                userCode[key] = value + " (via salutation button)";
+                console.log(`Executed addSalutation for ${key}`);
+            },
+            // Add more functions here for different button codes
+        };
+
+        // Function to handle button clicks (Event Delegation)
+        function handleButtonClick(event) {
+            const button = event.target;
+            const actionName = button.getAttribute('data-action');
+            const key = button.getAttribute('data-key');
+            const value = button.getAttribute('data-value');
+
+            // Check if the action exists in our 'actions' map and execute it
+            if (actionName && typeof actions[actionName] === 'function') {
+                actions[actionName](key, value);
+                console.log("Object after button click:", userCode);
+            } else {
+                console.error("Invalid or missing action:", actionName);
+            }
+        }
+
+        // Function to handle form submission (from previous fix)
+        function handleFormSubmit(event) {
+            event.preventDefault(); 
+            const form = event.target;
+            const formData = new FormData(form);
+            
+            formData.forEach((value, key) => {
+                userCode[key] = value;
+            });
+
+            console.log("Object after form submission:", userCode);
+            form.reset();
+        }
+
+        // Event Listeners
+        document.querySelector('div:first-child').addEventListener('click', handleButtonClick);
+        document.getElementById('myForm').addEventListener('submit', handleFormSubmit);
+
+    </script>
+</html>

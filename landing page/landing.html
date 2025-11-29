@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Web Designer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="landing.css">
+</head>
+
+<body>
+    <div class="header">
+        <img class="logo" src="" alt="Logo">
+        <h1>Wedding Web Designer</h1>
+    </div>
+
+    <div class="hero">
+        <h2>Create Your Dream Wedding Website</h2>
+        <p>Beautiful, customizable, and elegant wedding websites designed in minutes. Select themes, add details, share invitations — all in one place.</p>
+        <button onclick="window.location.href='/bg selector/BG selector.html'">Get Started</button>
+    </div>
+
+    <div class="features">
+        <h3>Why Choose Us?</h3>
+
+        <div class="feature-grid">
+            <div class="feature-box">
+                <h4>✨ Easy Customization</h4>
+                <p>Choose from stunning backgrounds, layouts, and fonts to match your wedding theme.</p>
+            </div>
+
+            <div class="feature-box">
+                <h4>💍 Personalized Designs</h4>
+                <p>Create a website that reflects your unique love story with photos, text, and music.</p>
+            </div>
+
+            <div class="feature-box">
+                <h4>📩 Share Instantly</h4>
+                <p>Share your wedding website with guests through a link or QR code instantly.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2025 Wedding Web Designer — Crafted with Love ❤️
+    </div>
+<script>
+
+window.addEventListener('DOMContentLoaded', () => {
+    document.body.style.opacity = 1;
+});
+
+
+const startBtn = document.querySelector('.hero button');
+if(startBtn){
+    startBtn.addEventListener('click', () => {
+        document.body.style.transition = 'opacity 0.6s ease';
+        document.body.style.opacity = 0;
+        setTimeout(() => {
+            window.location.href = 'background-selector.html';
+        }, 600);
+    });
+}
+</script>
+</body>
+</html>
